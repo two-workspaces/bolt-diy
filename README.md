@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/bolt-diy-server?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=bolt-diy-server)
 
-bolt.diy is the open-source AI app builder: describe an app, pick any LLM, and watch it write, run and preview a full-stack project in your browser. This template runs bolt.diy v1.0.1 on Railway from a prebuilt image, behind a login.
+[bolt.diy](https://github.com/stackblitz-labs/bolt.diy) is the open-source AI app builder: describe an app, pick any LLM, and watch it write, run and preview a full-stack project in your browser. This template runs bolt.diy v1.0.1 on Railway from a prebuilt image, behind a login.
 
 This is a community template, not made or supported by StackBlitz or the bolt.diy project.
 
